@@ -1,0 +1,264 @@
+
+> mobilehub-backend@2.0.0 start
+> node server.js
+
+✅ PRODUCT ROUTES LOADED: Version 3 (Clean Int + Clean Images)
+
+╔═══════════════════════════════════════════╗
+║   MobileHub Backend API Server           ║
+║   Running on: http://localhost:8080      ║
+║   Environment: development                  ║
+╚═══════════════════════════════════════════╝
+  
+------------------------------------------------
+✅ DATABASE CONNECTED SUCCESSFULLY
+   📂 Database: mpos_db
+   👤 User:     root
+   🌍 Host:     127.0.0.1:3306
+------------------------------------------------
+[BirthdayScheduler] Checking for birthdays...
+[BirthdayScheduler] No birthdays found to process today.
+[0mGET /api/shop-settings [36m304[0m 115.578 ms - -[0m
+[0mGET /api/products [36m304[0m 209.278 ms - -[0m
+[0mGET /api/brands [36m304[0m 208.263 ms - -[0m
+[0mGET /api/supplier-bills [32m200[0m 124.916 ms - 26[0m
+[0mGET /api/categories [36m304[0m 233.029 ms - -[0m
+[0mGET /api/sales [36m304[0m 36.099 ms - -[0m
+[0mGET /api/suppliers [32m200[0m 217.975 ms - 26[0m
+[0mGET /api/products [36m304[0m 26.211 ms - -[0m
+[0mGET /api/categories [36m304[0m 29.277 ms - -[0m
+[0mGET /api/supplier-bills [36m304[0m 17.115 ms - -[0m
+[0mGET /api/brands [36m304[0m 34.831 ms - -[0m
+[0mGET /api/shop-settings [36m304[0m 14.979 ms - -[0m
+[0mGET /api/sales [36m304[0m 9.077 ms - -[0m
+[0mGET /api/suppliers [36m304[0m 41.971 ms - -[0m
+[0mGET /api/sales [36m304[0m 1.187 ms - -[0m
+[0mPOST /api/auth/create-user [33m409[0m 18.537 ms - 59[0m
+[0mGET /api/auth/admin-count [36m304[0m 2.341 ms - -[0m
+[0mGET /api/shop-settings [36m304[0m 6.397 ms - -[0m
+[0mGET /api/products [36m304[0m 3.811 ms - -[0m
+[0mGET /api/brands [36m304[0m 63.429 ms - -[0m
+[0mGET /api/sales [36m304[0m 1.974 ms - -[0m
+[0mGET /api/supplier-bills [36m304[0m 54.994 ms - -[0m
+[0mGET /api/suppliers [36m304[0m 66.796 ms - -[0m
+[0mGET /api/categories [36m304[0m 75.120 ms - -[0m
+[0mGET /api/shop-settings [36m304[0m 30.504 ms - -[0m
+[0mGET /api/auth/admin-count [36m304[0m 1.453 ms - -[0m
+[0mGET /api/shop-settings [36m304[0m 3.780 ms - -[0m
+[LOGIN ATTEMPT] Raw: "admin", Norm: "admin", PassLen: 5
+[LOGIN FOUND] User: admin, Role: admin, HashLen: 60
+[LOGIN CHECK] Password Match: true
+[LOGIN SUCCESSS] Token generated
+[0mPOST /api/auth/login [32m200[0m 159.391 ms - 272[0m
+[0mGET /api/sales [36m304[0m 31.763 ms - -[0m
+[0mPOST /api/auth/create-user [33m409[0m 2.416 ms - 59[0m
+[0mPOST /api/auth/create-user [32m200[0m 122.347 ms - 117[0m
+[0mGET /api/auth/admin-count [36m304[0m 1.207 ms - -[0m
+[0mGET /api/shop-settings [36m304[0m 3.036 ms - -[0m
+[LOGIN ATTEMPT] Raw: "u", Norm: "u", PassLen: 1
+[LOGIN FOUND] User: u, Role: cashier, HashLen: 60
+[LOGIN CHECK] Password Match: true
+[LOGIN SUCCESSS] Token generated
+[0mPOST /api/auth/login [32m200[0m 117.861 ms - 266[0m
+[0mGET /api/products [36m304[0m 12.602 ms - -[0m
+[0mGET /api/categories [36m304[0m 81.810 ms - -[0m
+[0mGET /api/suppliers [33m403[0m 1.112 ms - 57[0m
+[0mGET /api/supplier-bills [33m403[0m 0.629 ms - 57[0m
+[0mGET /api/shop-settings [36m304[0m 18.421 ms - -[0m
+[0mGET /api/sales [36m304[0m 10.910 ms - -[0m
+[0mGET /api/brands [36m304[0m 63.124 ms - -[0m
+[0mGET /api/products [36m304[0m 3.911 ms - -[0m
+[0mGET /api/suppliers [33m403[0m 0.595 ms - 57[0m
+[0mGET /api/supplier-bills [33m403[0m 0.486 ms - 57[0m
+[0mGET /api/categories [36m304[0m 30.133 ms - -[0m
+[0mGET /api/shop-settings [36m304[0m 4.873 ms - -[0m
+[0mGET /api/brands [36m304[0m 24.170 ms - -[0m
+[0mGET /api/sales [36m304[0m 3.534 ms - -[0m
+[0mGET /api/products [36m304[0m 8.545 ms - -[0m
+[0mGET /api/suppliers [33m403[0m 0.532 ms - 57[0m
+[0mGET /api/supplier-bills [33m403[0m 1.076 ms - 57[0m
+[0mGET /api/categories [36m304[0m 47.339 ms - -[0m
+[0mGET /api/brands [36m304[0m 43.632 ms - -[0m
+[0mGET /api/shop-settings [36m304[0m 8.940 ms - -[0m
+[0mGET /api/sales [36m304[0m 3.776 ms - -[0m
+[LOGIN ATTEMPT] Raw: "admin", Norm: "admin", PassLen: 10
+[LOGIN FOUND] User: admin, Role: admin, HashLen: 60
+[LOGIN CHECK] Password Match: false
+[0mPOST /api/auth/login [33m401[0m 236.465 ms - 41[0m
+[LOGIN ATTEMPT] Raw: "testuser99", Norm: "testuser99", PassLen: 8
+[LOGIN FOUND] User: testuser99, Role: cashier, HashLen: 60
+[LOGIN CHECK] Password Match: true
+[LOGIN SUCCESSS] Token generated
+[0mPOST /api/auth/login [32m200[0m 235.476 ms - 290[0m
+[0mGET /api/products [36m304[0m 1.997 ms - -[0m
+[0mGET /api/categories [36m304[0m 19.572 ms - -[0m
+[0mGET /api/products [36m304[0m 1.467 ms - -[0m
+[0mGET /api/categories [36m304[0m 7.863 ms - -[0m
+[0mGET /api/brands [36m304[0m 18.219 ms - -[0m
+[0mGET /api/brands [36m304[0m 5.067 ms - -[0m
+[0mGET /api/suppliers [33m403[0m 0.650 ms - 57[0m
+[0mGET /api/suppliers [33m403[0m 0.521 ms - 57[0m
+[0mGET /api/supplier-bills [33m403[0m 0.597 ms - 57[0m
+[0mGET /api/supplier-bills [33m403[0m 0.509 ms - 57[0m
+[0mGET /api/shop-settings [36m304[0m 2.445 ms - -[0m
+[0mGET /api/products [36m304[0m 4.130 ms - -[0m
+[0mGET /api/brands [36m304[0m 11.637 ms - -[0m
+[0mGET /api/categories [36m304[0m 14.194 ms - -[0m
+[0mGET /api/supplier-bills [36m304[0m 2.352 ms - -[0m
+[0mGET /api/shop-settings [36m304[0m 2.802 ms - -[0m
+[0mGET /api/suppliers [36m304[0m 31.664 ms - -[0m
+[0mGET /api/sales [36m304[0m 1.069 ms - -[0m
+[0mGET /api/shop-settings [36m304[0m 1.352 ms - -[0m
+[0mGET /api/sales [36m304[0m 0.972 ms - -[0m
+[0mGET /api/sales [36m304[0m 2.351 ms - -[0m
+[0mGET /api/products [36m304[0m 7.810 ms - -[0m
+[0mGET /api/suppliers [33m403[0m 0.646 ms - 57[0m
+[0mGET /api/categories [36m304[0m 26.150 ms - -[0m
+[0mGET /api/supplier-bills [33m403[0m 0.519 ms - 57[0m
+[0mGET /api/brands [36m304[0m 28.135 ms - -[0m
+[0mGET /api/shop-settings [36m304[0m 4.372 ms - -[0m
+[0mGET /api/sales [36m304[0m 3.288 ms - -[0m
+[0mGET /api/products [36m304[0m 1.656 ms - -[0m
+[0mGET /api/categories [36m304[0m 23.463 ms - -[0m
+[0mGET /api/brands [36m304[0m 14.418 ms - -[0m
+[0mGET /api/suppliers [33m403[0m 0.629 ms - 57[0m
+[0mGET /api/supplier-bills [33m403[0m 0.777 ms - 57[0m
+[0mGET /api/shop-settings [36m304[0m 2.531 ms - -[0m
+[0mGET /api/products [36m304[0m 2.053 ms - -[0m
+[0mGET /api/brands [36m304[0m 8.251 ms - -[0m
+[0mGET /api/categories [36m304[0m 23.914 ms - -[0m
+[0mGET /api/suppliers [36m304[0m 27.270 ms - -[0m
+[0mGET /api/supplier-bills [36m304[0m 1.487 ms - -[0m
+[0mGET /api/shop-settings [36m304[0m 1.592 ms - -[0m
+[0mGET /api/sales [36m304[0m 0.955 ms - -[0m
+[0mGET /api/products [36m304[0m 2.556 ms - -[0m
+[0mGET /api/categories [36m304[0m 8.498 ms - -[0m
+[0mGET /api/suppliers [33m403[0m 0.794 ms - 57[0m
+[0mGET /api/brands [36m304[0m 22.788 ms - -[0m
+[0mGET /api/supplier-bills [33m403[0m 0.588 ms - 57[0m
+[0mGET /api/shop-settings [36m304[0m 1.925 ms - -[0m
+[0mGET /api/sales [36m304[0m 0.915 ms - -[0m
+[0mGET /api/sales [36m304[0m 1.121 ms - -[0m
+[0mGET /api/products [36m304[0m 1.498 ms - -[0m
+[0mGET /api/categories [36m304[0m 23.889 ms - -[0m
+[0mGET /api/suppliers [33m403[0m 0.527 ms - 57[0m
+[0mGET /api/brands [36m304[0m 16.018 ms - -[0m
+[0mGET /api/supplier-bills [33m403[0m 0.669 ms - 57[0m
+[0mGET /api/shop-settings [36m304[0m 1.462 ms - -[0m
+[0mGET /api/sales [36m304[0m 0.956 ms - -[0m
+[0mGET /api/products [36m304[0m 2.161 ms - -[0m
+[0mGET /api/products [36m304[0m 1.594 ms - -[0m
+[0mGET /api/products [36m304[0m 38.252 ms - -[0m
+[0mGET /api/products [36m304[0m 1.217 ms - -[0m
+[0mGET /api/products [36m304[0m 4.027 ms - -[0m
+[0mGET /api/products [36m304[0m 1.313 ms - -[0m
+[0mGET /api/categories [36m304[0m 37.117 ms - -[0m
+[0mGET /api/categories [36m304[0m 16.163 ms - -[0m
+[0mGET /api/suppliers [33m403[0m 0.620 ms - 57[0m
+[0mGET /api/supplier-bills [33m403[0m 0.543 ms - 57[0m
+[0mGET /api/brands [36m304[0m 19.565 ms - -[0m
+[0mGET /api/shop-settings [36m304[0m 12.076 ms - -[0m
+[0mGET /api/sales [36m304[0m 2.806 ms - -[0m
+[0mGET /api/products [36m304[0m 1.431 ms - -[0m
+[0mGET /api/categories [36m304[0m 7.501 ms - -[0m
+[0mGET /api/brands [36m304[0m 6.066 ms - -[0m
+[0mGET /api/suppliers [36m304[0m 29.627 ms - -[0m
+[0mGET /api/supplier-bills [36m304[0m 3.241 ms - -[0m
+[0mGET /api/shop-settings [36m304[0m 1.875 ms - -[0m
+[0mGET /api/sales [36m304[0m 0.878 ms - -[0m
+[0mGET /api/products [36m304[0m 1.188 ms - -[0m
+[0mGET /api/categories [36m304[0m 16.064 ms - -[0m
+[0mGET /api/suppliers [33m403[0m 0.473 ms - 57[0m
+[0mGET /api/brands [36m304[0m 15.230 ms - -[0m
+[0mGET /api/supplier-bills [33m403[0m 0.569 ms - 57[0m
+[0mGET /api/shop-settings [36m304[0m 1.238 ms - -[0m
+[0mGET /api/brands [36m304[0m 14.811 ms - -[0m
+[0mGET /api/sales [36m304[0m 0.978 ms - -[0m
+[0mGET /api/suppliers [33m403[0m 0.533 ms - 57[0m
+[0mGET /api/supplier-bills [33m403[0m 0.470 ms - 57[0m
+[0mGET /api/shop-settings [36m304[0m 1.625 ms - -[0m
+[0mGET /api/sales [36m304[0m 1.696 ms - -[0m
+[0mGET /api/products [36m304[0m 2.067 ms - -[0m
+[0mGET /api/brands [36m304[0m 15.926 ms - -[0m
+[0mGET /api/supplier-bills [36m304[0m 8.218 ms - -[0m
+[0mGET /api/shop-settings [36m304[0m 6.242 ms - -[0m
+[0mGET /api/categories [36m304[0m 22.285 ms - -[0m
+[0mGET /api/sales [36m304[0m 1.504 ms - -[0m
+[0mGET /api/suppliers [36m304[0m 30.854 ms - -[0m
+[0mGET /api/products [36m304[0m 1.951 ms - -[0m
+[0mGET /api/suppliers [33m403[0m 0.536 ms - 57[0m
+[0mGET /api/categories [36m304[0m 14.475 ms - -[0m
+[0mGET /api/brands [36m304[0m 14.482 ms - -[0m
+[0mGET /api/supplier-bills [33m403[0m 0.674 ms - 57[0m
+[0mGET /api/shop-settings [36m304[0m 1.893 ms - -[0m
+[0mGET /api/sales [36m304[0m 1.192 ms - -[0m
+[0mGET /api/products [36m304[0m 2.060 ms - -[0m
+[0mGET /api/categories [36m304[0m 4.910 ms - -[0m
+[0mGET /api/brands [36m304[0m 6.724 ms - -[0m
+[0mGET /api/suppliers [33m403[0m 0.548 ms - 57[0m
+[0mGET /api/supplier-bills [33m403[0m 0.496 ms - 57[0m
+[0mGET /api/shop-settings [36m304[0m 1.230 ms - -[0m
+[0mGET /api/sales [36m304[0m 0.982 ms - -[0m
+[0mGET /api/products [36m304[0m 2.223 ms - -[0m
+[0mGET /api/suppliers [33m403[0m 0.605 ms - 57[0m
+[0mGET /api/categories [36m304[0m 7.325 ms - -[0m
+[0mGET /api/brands [36m304[0m 7.488 ms - -[0m
+[0mGET /api/supplier-bills [33m403[0m 0.653 ms - 57[0m
+[0mGET /api/sales [36m304[0m 1.172 ms - -[0m
+[0mGET /api/shop-settings [36m304[0m 2.543 ms - -[0m
+[0mGET /api/products [36m304[0m 2.030 ms - -[0m
+[0mGET /api/categories [36m304[0m 15.384 ms - -[0m
+[0mGET /api/brands [36m304[0m 16.325 ms - -[0m
+[0mGET /api/suppliers [33m403[0m 0.763 ms - 57[0m
+[0mGET /api/supplier-bills [33m403[0m 0.506 ms - 57[0m
+[0mGET /api/shop-settings [36m304[0m 2.498 ms - -[0m
+[0mGET /api/sales [36m304[0m 1.322 ms - -[0m
+[0mGET /api/products [36m304[0m 1.318 ms - -[0m
+[0mGET /api/suppliers [33m403[0m 0.498 ms - 57[0m
+[0mGET /api/categories [36m304[0m 17.675 ms - -[0m
+[0mGET /api/supplier-bills [33m403[0m 0.485 ms - 57[0m
+[0mGET /api/brands [36m304[0m 22.127 ms - -[0m
+[0mGET /api/sales [36m304[0m 0.889 ms - -[0m
+[0mGET /api/shop-settings [36m304[0m 2.026 ms - -[0m
+[0mGET /api/products [36m304[0m 3.256 ms - -[0m
+[0mGET /api/suppliers [33m403[0m 0.525 ms - 57[0m
+[0mGET /api/categories [36m304[0m 17.358 ms - -[0m
+[0mGET /api/brands [36m304[0m 16.548 ms - -[0m
+[0mGET /api/supplier-bills [33m403[0m 0.517 ms - 57[0m
+[0mGET /api/shop-settings [36m304[0m 1.720 ms - -[0m
+[0mGET /api/sales [36m304[0m 1.762 ms - -[0m
+[0mGET /api/suppliers [33m403[0m 0.536 ms - 57[0m
+[0mGET /api/products [36m304[0m 3.413 ms - -[0m
+[0mGET /api/supplier-bills [33m403[0m 0.489 ms - 57[0m
+[0mGET /api/sales [36m304[0m 1.288 ms - -[0m
+[0mGET /api/brands [36m304[0m 17.271 ms - -[0m
+[0mGET /api/shop-settings [36m304[0m 7.495 ms - -[0m
+[0mGET /api/categories [36m304[0m 24.480 ms - -[0m
+[0mGET /api/products [36m304[0m 19.260 ms - -[0m
+[0mGET /api/brands [36m304[0m 28.600 ms - -[0m
+[0mGET /api/categories [36m304[0m 32.793 ms - -[0m
+[0mGET /api/suppliers [33m403[0m 1.470 ms - 57[0m
+[0mGET /api/products [36m304[0m 3.718 ms - -[0m
+[0mGET /api/supplier-bills [33m403[0m 0.595 ms - 57[0m
+[0mGET /api/sales [36m304[0m 6.596 ms - -[0m
+[0mGET /api/shop-settings [36m304[0m 11.237 ms - -[0m
+[0mGET /api/categories [36m304[0m 14.540 ms - -[0m
+[0mGET /api/brands [36m304[0m 4.966 ms - -[0m
+[0mGET /api/suppliers [33m403[0m 0.549 ms - 57[0m
+[0mGET /api/supplier-bills [33m403[0m 0.569 ms - 57[0m
+[0mGET /api/shop-settings [36m304[0m 1.466 ms - -[0m
+[0mGET /api/products [36m304[0m 1.318 ms - -[0m
+[0mGET /api/categories [36m304[0m 20.054 ms - -[0m
+[0mGET /api/suppliers [33m403[0m 0.520 ms - 57[0m
+[0mGET /api/brands [36m304[0m 20.206 ms - -[0m
+[0mGET /api/products [36m304[0m 1.534 ms - -[0m
+[0mGET /api/categories [36m304[0m 16.254 ms - -[0m
+[0mGET /api/brands [36m304[0m 13.085 ms - -[0m
+[0mGET /api/supplier-bills [36m304[0m 1.996 ms - -[0m
+[0mGET /api/shop-settings [36m304[0m 2.427 ms - -[0m
+[0mGET /api/suppliers [36m304[0m 31.262 ms - -[0m
+[0mGET /api/sales [36m304[0m 1.065 ms - -[0m
+[0mGET /api/supplier-bills [33m403[0m 0.612 ms - 57[0m
+[0mGET /api/sales [36m304[0m 0.925 ms - -[0m
+[0mGET /api/shop-settings [36m304[0m 1.407 ms - -[0m
+[0mGET /api/sales [36m304[0m 1.124 ms - -[0m

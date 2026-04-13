@@ -1,0 +1,56 @@
+
+> mobilehub-backend@2.0.0 start
+> node server.js
+
+✅ PRODUCT ROUTES LOADED: Version 3 (Clean Int + Clean Images)
+
+╔═══════════════════════════════════════════╗
+║   MobileHub Backend API Server           ║
+║   Running on: http://localhost:8080      ║
+║   Environment: development                  ║
+╚═══════════════════════════════════════════╝
+  
+------------------------------------------------
+✅ DATABASE CONNECTED SUCCESSFULLY
+   📂 Database: mpos_db
+   👤 User:     root
+   🌍 Host:     127.0.0.1:3306
+------------------------------------------------
+[0mGET /api/shop-settings [32m200[0m 10.120 ms - 273[0m
+[BirthdayScheduler] Checking for birthdays...
+[BirthdayScheduler] No birthdays found to process today.
+[0mGET /api/shop-settings [32m200[0m 3.274 ms - 273[0m
+[0mGET /api/shop-settings [32m200[0m 2.148 ms - 273[0m
+[0mGET /api/auth/admin-count [32m200[0m 26.312 ms - 31[0m
+[0mGET /api/shop-settings [32m200[0m 29.944 ms - 273[0m
+[0mGET /api/auth/admin-count [36m304[0m 176.166 ms - -[0m
+[0mGET /api/shop-settings [36m304[0m 180.034 ms - -[0m
+[0mGET /api/suppliers [33m403[0m 1.530 ms - 47[0m
+[0mGET /api/auth/admin-count [36m304[0m 64.683 ms - -[0m
+[0mGET /api/shop-settings [36m304[0m 93.042 ms - -[0m
+[0mGET /api/supplier-bills [33m403[0m 4.988 ms - 47[0m
+[0mGET /api/shop-settings [36m304[0m 7.436 ms - -[0m
+[0mGET /api/sales [32m200[0m 21.534 ms - 26[0m
+[0mGET /api/products [32m200[0m 147.143 ms - 26[0m
+[0mGET /api/categories [32m200[0m 130.124 ms - 26[0m
+[0mGET /api/brands [32m200[0m 124.259 ms - 26[0m
+[0mGET /api/shop-settings [36m304[0m 3.706 ms - -[0m
+[0mGET /api/auth/admin-count [36m304[0m 1.091 ms - -[0m
+[0mGET /api/products [36m304[0m 3.941 ms - -[0m
+[0mGET /api/categories [36m304[0m 18.111 ms - -[0m
+[0mGET /api/brands [36m304[0m 17.159 ms - -[0m
+[0mGET /api/suppliers [33m403[0m 0.266 ms - 47[0m
+[0mGET /api/supplier-bills [33m403[0m 0.390 ms - 47[0m
+[0mGET /api/sales [36m304[0m 4.044 ms - -[0m
+[0mGET /api/shop-settings [36m304[0m 8.591 ms - -[0m
+[LOGIN ATTEMPT] Raw: "admin", Norm: "admin", PassLen: 5
+[LOGIN FOUND] User: admin, Role: admin, HashLen: 60
+[LOGIN CHECK] Password Match: true
+[LOGIN SUCCESSS] Token generated
+[0mPOST /api/auth/login [32m200[0m 472.120 ms - 272[0m
+[0mGET /api/sales [36m304[0m 81.835 ms - -[0m
+[0mGET /api/products [36m304[0m 1.803 ms - -[0m
+[0mPOST /api/auth/create-user [33m409[0m 46.853 ms - 59[0m
+[0mPOST /api/auth/create-user [33m409[0m 14.955 ms - 59[0m
+[0mPOST /api/auth/create-user [33m409[0m 15.791 ms - 59[0m
+[0mGET /api/users [33m404[0m 0.539 ms - 45[0m
